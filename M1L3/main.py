@@ -32,4 +32,4 @@ async def on_message(message):
     else:
         await message.channel.send(message.content)
 
-client.run("MTE4NzgxOTY4OTU0ODcwOTk1OQ.GVyB6R.V5s36H55K3d-EyU7CMP8u_ZuVi8a49Oy7Cx-Ts")
+client.run("token")

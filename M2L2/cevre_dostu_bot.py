@@ -54,4 +54,4 @@ async def resim(ctx):
     await ctx.send(file=picture)
     time.sleep(1)
     await ctx.send(f'Hep birlikte tercih ve alışkanlıklarımızı değiştirerek çevre kirliliği sorununu çözmeye çalışalım ve dünyamızı temiz tutalım.')
-bot.run("MTE4NzgxOTY4OTU0ODcwOTk1OQ.GVyB6R.V5s36H55K3d-EyU7CMP8u_ZuVi8a49Oy7Cx-Ts")
+bot.run("token")
